@@ -1,0 +1,11 @@
+# Secrets
+.env
+gmail_client_secret.json
+
+# Python virtual env + caches
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
